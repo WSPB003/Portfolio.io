@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio ของบอล</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1 class="logo">MY Portfolio</h1>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">My Work</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- 🔻 หน้า Home -->
+    <section class="home" id="home">
+      <div class="intro">
+        <h1>Hello, my name is</h1>
+        <h2>Wasaphol Suphanarat</h2>
+        <h3 class="typewriter"><span id="typing-text"></span></h3>
+        <a href="#about" class="btn">About</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-wrapper">
+        <h2>About Me</h2>
+
+        <div class="about-content">
+          <!-- 🔹 รูปอยู่ฝั่งซ้าย -->
+          <div class="about-image">
+            <img src="images/profile.jpeg" alt="Wasaphol Suphanarat" />
+          </div>
+
+          <!-- 🔸 ข้อมูลส่วนตัวอยู่ฝั่งขวา -->
+          <div class="about-details">
+            <div class="about-section">
+              <h3>ข้อมูลส่วนตัว</h3>
+              <ul>
+                <li>ชื่อ - สกุล: วัศพล สุพรรณรัตน์</li>
+                <li>ชื่อเล่น: บอล</li>
+                <li>ที่อยู่ปัจจุบัน: ปทุมธานี</li>
+                <li>วันเกิด: 28 August 2003</li>
+                <li>อายุ: 21 ปี</li>
+                <li>Email: wasaphol.suph@bumail.net</li>
+                <li>เบอร์โทร: 092-617-0660</li>
+              </ul>
+            </div>
+
+            <div class="about-section">
+              <h3>การศึกษา</h3>
+              <ul>
+                <li>ระดับปริญญาตรี: มหาวิทยาลัยกรุงเทพ</li>
+                <li>คณะ: เทคโนโลยีสารสนเทศ</li>
+                <li>สาขา: วิทยาการคอมพิวเตอร์</li>
+                <li>GPA: 3.18</li>
+              </ul>
+            </div>
+
+            <div class="about-section">
+              <h3>ประสบการณ์</h3>
+              <ul>
+                <li>ได้รับโอกาสเป็นประธานสาขา วิทยาการคอมพิวเตอร์</li>
+                <li>รับผิดชอบเกี่ยวกับกิจกรรมของคณะ ในฐานะหัวหน้าสตาฟ</li>
+                <li>ทำระบบ POS โดยใช้ node.js ร่วมกับ mongodb</li>
+                <li>พัฒนาเว็บไซต์โดยใช้ Html Css JavaScript MySQL</li>
+                <li>Train Ai โดยใช้ Python </li>
+                <li>ออกแบบ Firewall ให้มีความปลอดภัยเบื้องต้น</li>
+                <li>ร่วมโชว์ผลงานระบบ IOT เครื่องกรอกอากาศ</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mywork" id="work">
+      <div class="mywork-wrapper">
+        <h2 id="work-title" class="scroll-grow">MY WORK & ACTIVITY</h2>
+
+        <!-- MY WORK -->
+        <p class="subtitle">MY WORK</p>
+        <div class="slider-container">
+          <button class="arrow left" onclick="slide('work', -1)">
+            &#10094;
+          </button>
+
+          <div class="slider-track" id="work-track">
+            <a
+              href="https://www.figma.com/design/VzXXD6R9LJ7aZO0WNGe2i4/CS356-DailyNutrition?node-id=17-1012&t=O7RxbfgOJPBVaxmH-1"
+              target="_blank"
+              class="work-box"
+            >
+              <h3>App : DailyNutrition</h3>
+              <p>พัฒนาแอปเกี่ยวกับคำนวนการกินต่อวัน</p>
+            </a>
+
+            <div class="work-box">
+              <h3>Training Ai for business</h3>
+              <p>Training Ai ในการตรวจสอบเมลและอารมณ์</p>
+            </div>
+
+            <a
+              href="https://www.figma.com/design/ONQvDZUgEVKH428NJVyO2W/Untitled?node-id=0-1&t=a3mnoNamfq2GA5PP-1"
+              target="_blank"
+              class="work-box"
+            >
+              <h3>An Integrated Tagging System for a Food Community Website</h3>
+              <p>พัฒนาเว็บไซต์สูตรอาหารโดยใช้ระบบแท็ก</p>
+            </a>
+
+            <a
+              href="https://github.com/WSPB003/POSNEWVersion"
+              target="_blank"
+              class="work-box"
+            >
+              <h3>
+                Integrated POS system for front-of-house and back-office
+                operations
+              </h3>
+              <p>พัฒนาเว็บไซต์ระบบ POS ขายหน้าร้านและหลังบ้าน</p>
+            </a>
+
+            <div class="work-box">
+              <h3>โครงการการตรวจสอบความปลอดภัยสำหรับระบบสารสนเทศ (จำลอง)</h3>
+              <p>
+                การออกแบบเครือข่ายให้มีความปลอดภัยเริ่มต้น และทดสอบการเจาะระบบ
+              </p>
+            </div>
+          </div>
+
+          <button class="arrow right" onclick="slide('work', 1)">
+            &#10095;
+          </button>
+        </div>
+
+        <!-- ACTIVITY -->
+        <p class="activity-label">ACTIVITY</p>
+        <div class="slider-container">
+          <button class="arrow left" onclick="slide('activity', -1)">
+            &#10094;
+          </button>
+          <div class="slider-track" id="activity-track">
+            <div class="activity-box">
+              <img src="images/P1.png" alt="รูปรวม" />
+              <h3>ได้รับโอกาสเป็นประธานสาขาวิทยาการคอม</h3>
+              <p>รับผิดชอบเกี่ยวกับกิจกรรมของคณะ</p>
+            </div>
+            <div class="activity-box">
+              <img src="images/P2.png" alt="รูปเดียว" />
+              <h3>ได้โอกาสเป็นหัวหน้าStaff</h3>
+              <p>ได้รับผิดชอบงานกิจกรรมของคณะในฐานะหัวหน้า</p>
+            </div>
+            <div class="activity-box">
+              <img src="images/P3.jpg" alt="โชว์ผลงานIOT" />
+              <h3>ได้โชว์ผลงานIOT</h3>
+              <p>ได้รับเลือกให้เข้าร่วมโชว์ผลงานในวัน cyber security</p>
+            </div>
+          </div>
+          <button class="arrow right" onclick="slide('activity', 1)">
+            &#10095;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="skills-wrapper">
+        <h2 class="scroll-grow">MY SKILLS</h2>
+        <p class="subtitle">WHAT I KNOW</p>
+
+        <div class="progress-bars">
+          <div class="progress-item">
+            <label>Java</label>
+            <div class="bar">
+              <div class="fill java"><span>40%</span></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <label>Python</label>
+            <div class="bar">
+              <div class="fill python"><span>60%</span></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <label>JavaScript</label>
+            <div class="bar">
+              <div class="fill js"><span>60%</span></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <label>C++</label>
+            <div class="bar">
+              <div class="fill cpp"><span>50%</span></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <label>HTML</label>
+            <div class="bar">
+              <div class="fill html"><span>50%</span></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <label>CSS</label>
+            <div class="bar">
+              <div class="fill css"><span>40%</span></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <label>MongoDB</label>
+            <div class="bar">
+              <div class="fill mongo"><span>50%</span></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <label>MySQL</label>
+            <div class="bar">
+              <div class="fill mysql"><span>50%</span></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <label>MS Office</label>
+            <div class="bar">
+              <div class="fill ms-office"><span>80%</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-description">
+          <p>
+            ตัวผมเป็นคนที่มุ่งมั่นในการพัฒนาทักษะด้านเทคโนโลยีสารสนเทศอย่างต่อเนื่อง
+            ทั้งในด้านการเขียนโปรแกรม การจัดการข้อมูล
+            และการใช้งานเครื่องมือที่จำเป็นต่อการทำงาน
+            ด้วยพื้นฐานที่หลากหลายและการเรียนรู้อย่างสม่ำเสมอ
+            ทำให้สามารถปรับตัวและนำความรู้ไปใช้ได้อย่างมีประสิทธิภาพ
+          </p>
+        </div>
+
+        <div class="certificates">
+          <img src="images/C1.png" alt="Certificate 1" class="popup-img" />
+          <img src="images/C2.png" alt="Certificate 2" class="popup-img" />
+        </div>
+
+        <!-- 🔻 ส่วน popup -->
+        <div class="popup-overlay" id="popup">
+          <span class="popup-close" onclick="closePopup()">×</span>
+          <img src="" alt="Popup Image" id="popup-img" />
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-wrapper">
+        <h2 class="scroll-grow">CONTACT ME</h2>
+        <p class="subtitle">GET IN TOUCH</p>
+
+        <div class="contact-details">
+          <div class="contact-row">
+            <img src="images/user.svg" alt="Name Icon" />
+            <span>วัศพล สุพรรณรัตน์</span>
+          </div>
+
+          <div class="contact-row">
+            <img src="images/phone.svg" alt="Phone Icon" />
+            <span>092-617-0660</span>
+          </div>
+
+          <div class="contact-row">
+            <img src="images/email.svg" alt="Email Icon" />
+            <span
+              ><a href="mailto:wasaphol.suph@bumail.net"
+                >wasaphol.suph@bumail.net</a
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      window.addEventListener("scroll", () => {
+        const sections = document.querySelectorAll("section");
+        const navLinks = document.querySelectorAll(".nav-links a");
+        let current = "";
+
+        sections.forEach((section) => {
+          const rect = section.getBoundingClientRect();
+          const isVisible = rect.top <= 150 && rect.bottom >= 150;
+
+          if (isVisible) {
+            current = section.getAttribute("id");
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.remove("active");
+          if (link.getAttribute("href") === `#${current}`) {
+            link.classList.add("active");
+          }
+        });
+      });
+    </script>
+
+    <script>
+      const popup = document.getElementById("popup");
+      const popupImg = document.getElementById("popup-img");
+      const certImages = document.querySelectorAll(".popup-img");
+
+      certImages.forEach((img) => {
+        img.addEventListener("click", () => {
+          popup.style.display = "flex";
+          popupImg.src = img.src;
+        });
+      });
+
+      function closePopup() {
+        popup.style.display = "none";
+        popupImg.src = "";
+      }
+    </script>
+
+    <script>
+      const text = "I'm a Developer..";
+      const typingText = document.getElementById("typing-text");
+
+      let charIndex = 0;
+      let typingSpeed = 120;
+      let erasingSpeed = 60;
+      let delayBetweenCycles = 1000;
+
+      function typeLoop() {
+        if (charIndex < text.length) {
+          typingText.textContent += text.charAt(charIndex);
+          charIndex++;
+          setTimeout(typeLoop, typingSpeed);
+        } else {
+          setTimeout(() => eraseLoop(), delayBetweenCycles);
+        }
+      }
+
+      function eraseLoop() {
+        if (charIndex > 0) {
+          typingText.textContent = text.substring(0, charIndex - 1);
+          charIndex--;
+          setTimeout(eraseLoop, erasingSpeed);
+        } else {
+          setTimeout(typeLoop, typingSpeed);
+        }
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        setTimeout(typeLoop, 500);
+      });
+    </script>
+
+    <!-- 🔧 JavaScript สำหรับ navbar scroll -->
+    <script>
+      window.addEventListener("scroll", function () {
+        const navbar = document.querySelector(".navbar");
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+        } else {
+          navbar.classList.remove("scrolled");
+        }
+      });
+    </script>
+
+    <script>
+      window.addEventListener("scroll", function () {
+        const title = document.getElementById("work-title");
+        const rect = title.getBoundingClientRect();
+        const trigger = window.innerHeight * 0.8;
+
+        if (rect.top < trigger) {
+          title.classList.add("scrolled");
+        } else {
+          title.classList.remove("scrolled");
+        }
+      });
+    </script>
+
+    <script>
+      const slideIndex = { work: 0, activity: 0 };
+
+      function slide(section, direction) {
+        const track = document.getElementById(`${section}-track`);
+        const items = track.children;
+        const total = items.length;
+
+        slideIndex[section] += direction;
+        if (slideIndex[section] < 0) slideIndex[section] = 0;
+        if (slideIndex[section] >= total) slideIndex[section] = total - 1;
+
+        const offset = -slideIndex[section] * 100;
+        track.style.transform = `translateX(${offset}%)`;
+      }
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const fills = document.querySelectorAll(".fill");
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("animate");
+              }
+            });
+          },
+          {
+            threshold: 0.5,
+          }
+        );
+
+        fills.forEach((fill) => observer.observe(fill));
+      });
+    </script>
+  </body>
+</html>

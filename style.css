@@ -1,0 +1,682 @@
+/* Reset + font */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* 🔹 Navigation Bar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: transparent;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: none;
+}
+
+.navbar.scrolled {
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: #0066cc;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a.active {
+  color: #0066cc;
+  border-bottom: 2px solid #0066cc;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #0066cc;
+}
+
+/* 🔹 หน้า Home */
+.home {
+  height: 85vh;
+  padding-top: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(to right, #e6f3ff, #e6f3ff);
+}
+
+.intro h1 {
+  font-size: 2rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.intro h2 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #0066cc;
+  margin-bottom: 1.5rem;
+}
+
+.typewriter {
+  font-size: 1.8rem;
+  color: #0066cc;
+  white-space: nowrap;
+  overflow: hidden;
+  /* border-right: 2px solid #0066cc; ❌ ลบเส้นกระพริบ */
+}
+
+/* เอฟเฟกต์พิมพ์ตัวอักษร */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* เอฟเฟกต์เส้นกระพริบ */
+@keyframes blink-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: #0066cc;
+  }
+}
+
+.btn {
+  display: inline-block;
+  background-color: #0066cc;
+  color: white;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #004d99;
+}
+
+/* 🔹 Header */
+header {
+  background-color: #e6f3ff;
+  color: white;
+  text-align: center;
+  padding: 6rem 1rem 3rem;
+}
+
+header h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* 🔹 About Section */
+.about {
+  padding: 80px 2rem;
+  background-color: #ffffff;
+  color: #333;
+}
+
+.about-wrapper {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about h2 {
+  font-size: 2.2rem;
+  color: #0066cc;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.about-image {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+  order: 0;
+}
+
+.about-image img {
+  max-width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+.about-details {
+  flex: 2;
+  min-width: 280px;
+  max-width: 600px;
+  order: 1;
+  margin-left: 60px;
+}
+
+.about-section {
+  margin-bottom: 2rem;
+}
+
+.about-section h3 {
+  font-size: 1.5rem;
+  color: #004a99;
+  margin-bottom: 1rem;
+}
+
+.about-section ul {
+  list-style: none;
+  padding-left: 0;
+  line-height: 1.8;
+}
+
+.about-section ul li::before {
+  content: "• ";
+  color: #0066cc;
+  font-weight: bold;
+}
+
+/* 🔸 Responsive Layout */
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-image img {
+    max-width: 180px;
+  }
+
+  .about-image,
+  .about-details {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* 🔹 Section My Work */
+.mywork {
+  padding: 80px 2rem;
+  background-color: #f3faff;
+  color: #333;
+  text-align: center;
+}
+
+.mywork-wrapper {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.mywork h2 {
+  font-size: 2.2rem;
+  color: #0066cc;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+.scroll-grow {
+  font-size: 2.2rem;
+  color: #0066cc;
+  transition: font-size 0.4s ease;
+}
+
+.scroll-grow.scrolled {
+  font-size: 3rem; /* ✅ ขยายเมื่อ scroll */
+}
+
+.work-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.work-box {
+  flex: 1 1 280px;
+  background-color: #ffffff;
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.work-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.work-box h3 {
+  font-size: 1.4rem;
+  color: #0066cc;
+  margin-bottom: 0.5rem;
+}
+
+.work-box p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.activity-label {
+  font-size: 1.1rem;
+  color: #666;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.activity-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.activity-box {
+  flex: 1 1 280px;
+  background-color: #ffffff;
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  text-align: center; /* ✅ จัดเนื้อหาทั้งกล่องให้อยู่กลาง */
+}
+
+.activity-box:hover {
+  transform: translateY(-5px);
+}
+
+.activity-box h3 {
+  font-size: 1.2rem;
+  color: #0066cc;
+  margin-bottom: 0.5rem;
+}
+
+.activity-box p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.activity-box img {
+  width: 100px; /* ✅ ปรับจาก 60px เป็น 100px */
+  height: auto;
+  margin: 0 auto 1rem;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.activity-box:hover img {
+  transform: scale(1.07);
+}
+
+.skills {
+  padding: 100px 2rem;
+  background-color: #ffffff;
+  color: #333;
+  text-align: center;
+}
+
+.skills-wrapper {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.skills h2 {
+  font-size: 2.2rem;
+  color: #0066cc;
+  margin-bottom: 0.5rem;
+}
+
+.skills .subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.skill-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.skill-card {
+  background-color: #f3faff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 160px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+
+.skill-card h3 {
+  font-size: 1rem;
+  color: #0066cc;
+  margin-bottom: 0.5rem;
+}
+
+.skill-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.skills-description {
+  margin-top: 2rem;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.certificates {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.certificates img {
+  width: 280px; /* ✅ ขยายจากเดิม */
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.certificates img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popup-overlay img {
+  max-width: 90%;
+  max-height: 80vh;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  animation: zoomIn 0.4s ease;
+}
+
+.popup-close {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 🧱 Layout */
+.progress-bars {
+  max-width: 800px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.progress-item label {
+  font-weight: 600;
+  color: #0066cc;
+  margin-bottom: 0.4rem;
+  display: block;
+  text-align: left;
+}
+
+.bar {
+  width: 100%;
+  height: 18px;
+  background-color: #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.fill {
+  position: relative;
+  height: 100%;
+  border-radius: 12px;
+  transition: width 1s ease-in-out;
+  width: 0%; /* เริ่มต้นที่ 0% */
+}
+
+.fill span {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.fill.java       { background-color: #f89820; }
+.fill.python     { background-color: #3c9d9b; }
+.fill.js         { background-color: #f7c200; }
+.fill.cpp        { background-color: #00599c; }
+.fill.html       { background-color: #e34c26; }
+.fill.css        { background-color: #0099cc; }
+.fill.mongo      { background-color: #47a248; }
+.fill.mysql      { background-color: #3e8ac9; }
+.fill.ms-office  { background-color: #28a745; }
+
+/* เมื่อมี class .animate ให้แสดงความสามารถจริง */
+.fill.animate.java       { width: 40%; }
+.fill.animate.python     { width: 60%; }
+.fill.animate.js         { width: 60%; }
+.fill.animate.cpp        { width: 50%; }
+.fill.animate.html       { width: 50%; }
+.fill.animate.css        { width: 40%; }
+.fill.animate.mongo      { width: 50%; }
+.fill.animate.mysql      { width: 50%; }
+.fill.animate.ms-office  { width: 80%; }
+
+.fill.animate span {
+  opacity: 1;
+}
+
+.contact {
+  padding: 120px 2rem; /* ✅ ขยายพื้นที่แนวตั้งขึ้นจาก 100px */
+  background-color: #ffffff;
+  color: #333;
+  text-align: center;
+}
+
+.contact-wrapper {
+  max-width: 800px;
+  margin: auto;
+}
+
+.contact h2 {
+  font-size: 2.4rem; /* ✅ เพิ่มขนาดหัวข้อ */
+  color: #0066cc;
+  margin-bottom: 0.5rem;
+}
+
+.contact .subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem; /* ✅ เพิ่มระยะห่างระหว่างแถวข้อมูล */
+  align-items: flex-start;
+  margin-top: 3rem; /* ✅ เว้นจากหัวข้อยาวขึ้น */
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* ✅ ขยายช่องว่างระหว่างไอคอนกับข้อความ */
+  font-size: 1.05rem;
+}
+
+.contact-row img {
+  width: 28px; /* ✅ ขยายขนาดไอคอนเล็กน้อย */
+  height: 28px;
+}
+
+.contact-row a {
+  color: #0066cc;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-row a:hover {
+  color: #004d99;
+}
+
+/* 🔹 Slider Container สำหรับ Work & Activity */
+.slider-container {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  margin: 2rem 0;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+/* ใช้ร่วมกับ work-box และ activity-box */
+.slider-track .work-box,
+.slider-track .activity-box {
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+/* 🔹 ลูกศรเลื่อนซ้าย–ขวา */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: #0066cc;
+  cursor: pointer;
+  z-index: 10;
+  padding: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.arrow:hover {
+  color: #004d99;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+/* 🔸 Responsive ปรับให้ slider ใช้งานบนมือถือ */
+@media (max-width: 768px) {
+  .slider-track .work-box,
+  .slider-track .activity-box {
+    padding: 1.5rem 1rem;
+  }
+
+  .arrow {
+    font-size: 1.5rem;
+  }
+
+  .work-box {
+    display: block; /* ✅ ให้ทั้งกล่องคลิกได้ */
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .work-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  }
+}
